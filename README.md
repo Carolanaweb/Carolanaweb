@@ -1,16 +1,17 @@
-## Hi there 👋
+<h2 align="center">✦ Olá! Eu sou a Carol 👋 ✦</h2>
 
-<!--
-**Carolanaweb/Carolanaweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  💻 Desenvolvedora em formação, apaixonada por tecnologia e criatividade.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  🌱 Atualmente estou aprendendo e explorando o mundo da programação.
+  <br>
+  🎨 Gosto de unir tecnologia, design e criatividade para construir coisas interessantes.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⊹ Tecnologias que estou aprendendo
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
